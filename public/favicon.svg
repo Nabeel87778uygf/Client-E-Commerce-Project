@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- APNA BAZAAR Red Shopping Cart Icon — Large, Bold, Full-Height Browser Tab Icon -->
+  <g fill="#E53235">
+    <!-- Handle -->
+    <path d="M1 4.5h4.8c.8 0 1.5.5 1.7 1.3l.8 2.8" stroke="#E53235" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <!-- Basket body -->
+    <path d="M7.8 8.6h20.8c.9 0 1.5.8 1.3 1.7l-2.4 10.4c-.2.8-.9 1.4-1.7 1.4H11.2c-.8 0-1.6-.6-1.8-1.4L7.1 7.2" stroke="#E53235" stroke-width="0.8" stroke-linejoin="round"/>
+    
+    <!-- Base rack -->
+    <line x1="10" y1="24" x2="24" y2="24" stroke="#E53235" stroke-width="2.2" stroke-linecap="round"/>
+    
+    <!-- Wheels -->
+    <circle cx="12.5" cy="27.8" r="2.8"/>
+    <circle cx="21.5" cy="27.8" r="2.8"/>
+  </g>
+</svg>
